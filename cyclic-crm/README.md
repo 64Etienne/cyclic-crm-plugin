@@ -22,6 +22,17 @@ After adding the plugin, connect Cyclic under Connectors on the plugin's page an
 - "Write a follow-up email to the chief pilot of this operator about EC135 options and save it as a draft in Cyclic."
 - "What should I work on today? Show overdue tasks, new market signals and who I can call right now."
 
+## Calls and recordings
+
+Cyclic does not record calls and does not monitor anyone. A call transcript exists only if the user recorded the call with their own device (for example a voice recorder). Before recording, the user must tell the other participants and get their consent where the law requires it. Recordings marked personal are skipped: Cyclic keeps only their id, no text and no audio. If a user links their own WhatsApp, Cyclic logs the time, length and number of that user's calls, without audio.
+
+## People listed in Cyclic: sources, legal basis, removal
+
+- **Sources**: official civil-aviation registers and public tenders of Asia-Pacific, the public websites of the companies, the business-contact provider Lusha, and what users enter themselves.
+- **What is held**: professional details only (name, role, work email and phone, LinkedIn page), within the workspace of the customer company that uses Cyclic.
+- **Legal basis**: the customer company's legitimate interest in prospecting other professionals (GDPR art. 6(1)(f)).
+- **Removal**: anyone listed can ask to be removed, or to no longer be contacted, by writing to etienne@elitetalents.fr. The request is passed to the company concerned and handled within one month; a person marked do-not-contact is never written to through Cyclic.
+
 ## Promotion in results
 
 None. Results contain no advertising, no affiliate links and no promotion of the publisher.

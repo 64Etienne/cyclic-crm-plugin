@@ -1,7 +1,7 @@
 {
   "name": "cyclic-crm",
   "displayName": "Cyclic CRM",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Helicopter sales CRM for Asia-Pacific: accounts, fleets from official registers, people, signals, deals and calls, read and updated from Claude.",
   "author": {
     "name": "Cyclic (SASU EBO)",

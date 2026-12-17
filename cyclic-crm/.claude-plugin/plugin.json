@@ -1,0 +1,17 @@
+{
+  "name": "cyclic-crm",
+  "displayName": "Cyclic CRM",
+  "version": "1.0.0",
+  "description": "Helicopter sales CRM for Asia-Pacific: accounts, fleets from official registers, people, signals, deals and calls, read and updated from Claude.",
+  "author": {
+    "name": "Cyclic (SASU EBO)",
+    "url": "https://cyclic-crm.pages.dev"
+  },
+  "homepage": "https://cyclic-crm.pages.dev/connecteur?lang=en",
+  "documentationUrl": "https://cyclic-crm.pages.dev/connecteur?lang=en&utm_source=claude.ai&utm_medium=annuaire",
+  "supportUrl": "mailto:etienne@elitetalents.fr",
+  "privacyPolicyUrl": "https://cyclic-crm.pages.dev/confidentialite?lang=en&utm_source=claude.ai&utm_medium=annuaire",
+  "repository": "https://github.com/64Etienne/cyclic-crm-plugin",
+  "license": "MIT",
+  "keywords": ["crm", "sales", "helicopter", "aviation", "asia-pacific", "prospecting", "fleet"]
+}

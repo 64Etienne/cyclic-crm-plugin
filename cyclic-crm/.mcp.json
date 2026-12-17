@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cyclic": {
+      "type": "http",
+      "url": "https://cyclic-crm.pages.dev/api/mcp"
+    }
+  }
+}
